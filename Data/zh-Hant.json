@@ -523,7 +523,5 @@
   "logview.context_menu.copy_selection": "複製",
   "modpack_browser.loading": "載入中...",
   "modpack_file_browser.loading": "載入中...",
-  "modpack_file_browser.file_name.header": "版本名稱",
-  "modpack_file_browser.release_date.header": "發布日期",
-  "modpack_file_browser.download_count.header": "下載次數"
+  "modpack_file_browser.download_count.format": "{0} 次下載"
 }

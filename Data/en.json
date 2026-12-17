@@ -523,7 +523,5 @@
   "logview.context_menu.copy_selection": "Copy",
   "modpack_browser.loading": "Loading...",
   "modpack_file_browser.loading": "Loading...",
-  "modpack_file_browser.file_name.header": "Name",
-  "modpack_file_browser.release_date.header": "Release Date",
-  "modpack_file_browser.download_count.header": "Downloads"
+  "modpack_file_browser.download_count.format": "{0} Download(s)"
 }
