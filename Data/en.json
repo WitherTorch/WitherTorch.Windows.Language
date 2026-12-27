@@ -463,7 +463,7 @@
   "java_argument_window.java_post_arguments.label": "Post-Args: ",
   "about_box": "About {0} ...",
   "about_box.version.label": "Version {0}",
-  "about_box.version.label.dev": "Version {0} ({1})",
+  "about_box.version.label.dev": "Version {0}_dev\n({1})",
   "about_box.version.label.other_branch": "{0}_branch_{1}\n({2})",
   "about_box.developers.label": "Developers: ",
   "about_box.testers.label": "Testers: ",
